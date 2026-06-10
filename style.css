@@ -1,0 +1,328 @@
+/* Variáveis CSS para fácil controle de estados e temas */
+:root {
+    --primary-color: #1b5e20;
+    --secondary-color: #2e7d32;
+    --bg-light: #f4f6f4;
+    --text-color: #212121;
+    --white: #ffffff;
+    --dark: #111111;
+    --font-base: 1rem;
+    --font-heading: 1.25rem;
+}
+
+/* Modo de Alto Contraste */
+body.alto-contraste {
+    --primary-color: #ffff00;
+    --secondary-color: #00ffff;
+    --bg-light: #000000;
+    --text-color: #ffffff;
+    --white: #000000;
+    --dark: #ffffff;
+}
+
+body.alto-contraste header,
+body.alto-contraste footer,
+body.alto-contraste .item-jornada,
+body.alto-contraste .card-header {
+    border: 2px solid #ffffff;
+    background: #000000 !important;
+}
+
+/* Reset de estilos básicos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: var(--font-base);
+    color: var(--text-color);
+    background-color: var(--white);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Ocultar elementos estruturais mantendo acessibilidade por leitores de tela */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+/* Barra de Acessibilidade */
+.barra-acessibilidade {
+    background-color: var(--dark);
+    padding: 5px 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.barra-acessibilidade button {
+    background: transparent;
+    border: 1px solid var(--white);
+    color: var(--white);
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Cabeçalho e Menu */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    height: 50px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--white);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Seção Hero */
+.hero {
+    background-size: cover;
+    background-position: center;
+    color: var(--white);
+    padding: 100px 0;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: calc(var(--font-heading) * 2);
+    margin-bottom: 20px;
+}
+
+.btn-principal {
+    display: inline-block;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    padding: 12px 24px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* Grade da Jornada */
+.secao {
+    padding: 60px 0;
+}
+
+.secao h2 {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.grade-jornada {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.item-jornada {
+    background-color: var(--bg-light);
+    padding: 25px;
+    border-radius: 8px;
+    border-top: 5px solid var(--primary-color);
+}
+
+/* Carrossel de Imagens */
+.carrossel-secao {
+    background-color: var(--bg-light);
+    padding: 60px 0;
+}
+
+.carrossel {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.carrossel-slides {
+    position: relative;
+    height: 450px;
+}
+
+.slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+    display: flex;
+    flex-direction: column;
+}
+
+.slide.ativo {
+    opacity: 1;
+    position: relative;
+}
+
+.slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.legenda {
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    padding: 10px;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+}
+
+.carrossel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    z-index: 10;
+}
+
+.carrossel-btn.anterior { left: 10px; }
+.carrossel-btn.proximo { right: 10px; }
+
+/* Cards Expansíveis */
+.grade-cards {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.card-expansivel {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.card-header {
+    width: 100%;
+    background-color: var(--bg-light);
+    padding: 15px;
+    text-align: left;
+    border: none;
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-conteudo {
+    padding: 15px;
+    background-color: var(--white);
+    border-top: 1px solid #ddd;
+}
+
+/* Quiz */
+.quiz-secao {
+    padding: 60px 0;
+    background: var(--bg-light);
+}
+
+.o-quiz {
+    max-width: 600px;
+    background: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.alternativa-btn {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    background: var(--bg-light);
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    text-align: left;
+}
+
+.alternativa-btn:hover {
+    background: var(--secondary-color);
+    color: var(--white);
+}
+
+.oculto { display: none; }
+
+/* Rodapé */
+footer {
+    background-color: var(--dark);
+    color: var(--white);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}
+
+/* Responsividade Geral */
+@media (max-width: 768px) {
+    .menu-toggle { display: block; }
+    nav {
+        display: none;
+        width: 100%;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        background-color: var(--primary-color);
+        padding: 20px;
+    }
+    nav.ativo { display: block; }
+    nav ul { flex-direction: column; gap: 15px; }
+    .carrossel-slides { height: 300px; }
+}

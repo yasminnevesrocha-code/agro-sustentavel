@@ -1,1 +1,147 @@
 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Da Baía à Mesa: O Agro Sustentável em Paranaguá</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <a href="#conteudo-principal" class="sr-only">Pular para o conteúdo principal</a>
+
+    <div class="barra-acessibilidade" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-diminuir" aria-label="Diminuir tamanho da fonte">A-</button>
+        <button id="btn-aumentar" aria-label="Aumentar tamanho da fonte">A+</button>
+        <button id="btn-contraste" aria-label="Alternar modo de alto contraste">🌓 Alto Contraste</button>
+    </div>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="Logotipo do Projeto Da Baía à Mesa">
+            </div>
+            <button class="menu-toggle" id="menu-btn" aria-label="Abrir menu de navegação" aria-expanded="false">
+                ☰
+            </button>
+            <nav id="menu-navegacao">
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#jornada">A Jornada do Agro</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+                    <li><a href="#quiz">Quiz Interativo</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section id="inicio" class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('img/Hero_paranagua.png');">
+            <div class="container hero-conteudo">
+                <h1>Da Baía à Mesa</h1>
+                <p>Descubra a força da agricultura familiar, da tecnologia e da sustentabilidade que movem o litoral de Paranaguá.</p>
+                <a href="#jornada" class="btn-principal">Explorar a Jornada</a>
+            </div>
+        </section>
+
+        <section id="jornada" class="container secao">
+            <h2>Os Pilares do Agro em Paranaguá</h2>
+            <div class="grade-jornada">
+                <article class="item-jornada">
+                    <h3>1. Agricultura Familiar e Agroecologia</h3>
+                    <p>Nas colônias rurais como Alexandra, o foco está na pequena propriedade. Destaca-se o cultivo sustentável do palmito pupunha e a tradicional farinha de mandioca do litoral.</p>
+                </article>
+                <article class="item-jornada">
+                    <h3>2. Programa VRS</h3>
+                    <p>O programa Vocações Regionais Sustentáveis impulsiona comunidades tradicionais da Baía (como Piaçaguera e Eufrasina), estruturando cadeias de valor da terra ao e-commerce.</p>
+                </article>
+                <article class="item-jornada">
+                    <h3>3. Infraestrutura e Tecnologia</h3>
+                    <p>A chegada da Energia Trifásica e da conectividade rural permite que pequenos produtores instalem agroindústrias modernas e gerenciem lavouras com precisão.</p>
+                </article>
+                <article class="item-jornada">
+                    <h3>4. Logística Portuária Verde</h3>
+                    <p>O Porto de Paranaguá abastece o agro nacional com fertilizantes, provando que eficiência econômica e preservação dos manguezais caminham juntas.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="galeria" class="carrossel-secao">
+            <div class="container">
+                <h2>Galeria do Agro Litorâneo</h2>
+                <div class="carrossel" role="region" aria-label="Galeria de Imagens Rotativa">
+                    <div class="carrossel-slides">
+                        <div class="slide ativo">
+                            <img src="img/Colonia_alexandra.png" alt="Pequena propriedade rural na Colônia Alexandra envolta pela Mata Atlântica">
+                            <p class="legenda">Colônia Alexandra: Berço da agricultura tradicional de Paranaguá.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="img/Palmito_pupunha.png" alt="Plantação sustentável de palmito pupunha no litoral">
+                            <p class="legenda">Cultivo ecológico de palmito pupunha, gerando renda e preservando o meio ambiente.</p>
+                        </div>
+                        <div class="slide">
+                            <img src="img/Porto_sustentavel.png" alt="Porto de Paranaguá operando em harmonia com as águas da baía">
+                            <p class="legenda">Porto de Paranaguá: Referência internacional em gestão ambiental.</p>
+                        </div>
+                    </div>
+                    <button class="carrossel-btn anterior" id="btn-prev" aria-label="Slide anterior">❮</button>
+                    <button class="carrossel-btn proximo" id="btn-next" aria-label="Próximo slide">❯</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="sustentabilidade" class="container secao">
+            <h2>Práticas Sustentáveis no Litoral</h2>
+            <div class="grade-cards">
+                <div class="card-expansivel">
+                    <button class="card-header" aria-expanded="false" aria-controls="conteudo-card-1">
+                        <h3>Manejo Ecológico do Solo <span>+</span></h3>
+                    </button>
+                    <div id="conteudo-card-1" class="card-conteudo" hidden>
+                        <p>O cultivo consorciado e a agroecologia reduzem a necessidade de insumos químicos agressivos, protegendo o solo sensível da Mata Atlântica e os recursos hídricos locais.</p>
+                    </div>
+                </div>
+
+                <div class="card-expansivel">
+                    <button class="card-header" aria-expanded="false" aria-controls="conteudo-card-2">
+                        <h3>Valorização das Comunidades Tradicionais <span>+</span></h3>
+                    </button>
+                    <div id="conteudo-card-2" class="card-conteudo" hidden>
+                        <p>Por meio do cooperativismo e do Programa VRS, ilhéus e caiçaras garantem renda digna protegendo ecossistemas vitais como os manguezais e estuários.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="quiz" class="quiz-secao">
+            <div class="container o-quiz">
+                <h2>Desafio Agro Sustentável</h2>
+                <p>Teste seus conhecimentos sobre a produção responsável no litoral do Paraná!</p>
+                <div id="quiz-container">
+                    <div id="pergunta-container">
+                        <p id="texto-pergunta">A pergunta aparecerá aqui.</p>
+                        <div id="alternativas-container"></div>
+                    </div>
+                    <button id="btn-proxima-pergunta" class="oculto">Próxima Pergunta</button>
+                    <div id="resultado-container" class="oculto">
+                        <h3>Resultado Final</h3>
+                        <p id="nota-quiz"></p>
+                        <button id="btn-reiniciar-quiz">Tentar Novamente</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-container">
+            <p>&copy; 2026 Concurso Agrinho. Desenvolvido para fins educacionais.</p>
+            <p>Município: Paranaguá – PR</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
